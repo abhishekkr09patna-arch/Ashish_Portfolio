@@ -1,160 +1,195 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ashish Kumar | Developer Portfolio</title>
-
-    <link rel="stylesheet" href="style.css">
-
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d19">
+  <meta name="description" content="Ashish Kumar — BCA student and aspiring Full Stack Developer. Explore my projects, skills and learning journey.">
+  <title>Ashish Kumar | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
-
 <body>
-    <!-- Navigation Bar -->
-    <nav class="navbar">
-        <h2 class="logo">Ashish<span>.</span></h2>
+  <div class="page-glow page-glow-one" aria-hidden="true"></div>
+  <div class="page-glow page-glow-two" aria-hidden="true"></div>
 
-        <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Ashish home">Ashish<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-panel">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#journey" class="nav-link">Journey</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
         </ul>
+        <button class="theme-toggle" type="button" aria-label="Switch color theme" title="Switch color theme">
+          <span class="theme-icon">☼</span>
+        </button>
+      </div>
     </nav>
+  </header>
 
-    <!-- Hero Section -->
-    <header id="home" class="hero">
-
-        <div class="hero-content">
-            <img src="assets/profile.png" alt="Ashish Kumar" class="profile-photo">
-
-            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
-
-            <h1>Hi, I'm <span>Ashish Kumar</span></h1>
-
-            <h2>Future Full Stack Developer</h2>
-
-            <p>
-                I am a BCA student passionate about programming,
-                web development and building creative projects.
-            </p>
-
-            <a href="#projects" class="main-btn">Explore My Projects</a>
-
-        </div>
-
-    </header>
-
-    <!-- About Section -->
-    <section id="about">
-
-        <h2>About Me</h2>
-
-        <p>
-            Hello! I am Ashish Kumar, a BCA student.
-            I am learning Full Stack Development and
-            improving my programming skills through practical projects.
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span> OPEN TO LEARNING & COLLABORATION</div>
+        <p class="hero-kicker">HELLO, I'M ASHISH KUMAR</p>
+        <h1>I build things for<br>the <span class="gradient-text">web.</span></h1>
+        <div class="role-line">BCA Student <span>/</span> Aspiring Full Stack Developer</div>
+        <p class="hero-description">
+          I’m learning to turn ideas into useful digital experiences through web development,
+          programming and hands-on projects.
         </p>
-
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills">
-
-        <h2>My Skills</h2>
-
-        <div class="skills-container">
-
-            <div class="skill">HTML</div>
-            <div class="skill">CSS</div>
-            <div class="skill">JavaScript</div>
-            <div class="skill">Python</div>
-            <div class="skill">Java</div>
-
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
+          <a class="button button-secondary" href="#contact">Get in touch</a>
         </div>
-
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects">
-
-        <h2>My Projects</h2>
-
-        <div class="project-container">
-
-            <div class="project-card">
-
-                <h3>MiniOS</h3>
-
-                <p>
-                    A virtual operating system built using Python.
-                </p>
-
-                <a href="https://minios-ashish.streamlit.app/" target="_blank" rel="noopener noreferrer">
-                    Live Demo
-                </a>
-
-            </div>
-
-            <div class="project-card">
-
-                <h3>Chatbot</h3>
-
-                <p>
-                    An interactive chatbot application.
-                </p>
-
-                <a href="https://ashish-coder-hse7zeph3zpuzn7au4ngmo.streamlit.app/" target="_blank"
-                    rel="noopener noreferrer">
-                    Live Demo
-                </a>
-
-            </div>
-
+        <div class="social-row">
+          <a href="https://github.com/abhishekkr09patna-arch" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
+          <span class="social-divider"></span>
+          <a href="#contact">Contact <span>↗</span></a>
         </div>
+      </div>
 
+      <div class="hero-visual reveal">
+        <div class="visual-orbit orbit-one"></div>
+        <div class="visual-orbit orbit-two"></div>
+        <div class="profile-frame">
+          <div class="profile-topline"><span></span><span></span><span></span><small>developer.profile</small></div>
+          <img src="assets/profile.webp" alt="Portrait of Ashish Kumar" class="profile-photo">
+          <div class="profile-caption">
+            <div><strong>Ashish Kumar</strong><span>Learning by building.</span></div>
+            <span class="caption-mark">AK<span>.</span></span>
+          </div>
+        </div>
+        <div class="floating-chip chip-code"><span class="chip-symbol">&lt;/&gt;</span><span>Code<br><b>Learn · Build</b></span></div>
+        <div class="floating-chip chip-location"><span class="chip-symbol">↗</span><span>Mindset<br><b>Always learning</b></span></div>
+      </div>
     </section>
 
-    <!-- Goal Section -->
-    <section id="goal">
-
-        <h2>My Career Goal</h2>
-
-        <p>
-            My goal is to become a professional Full Stack Developer
-            and build useful real-world applications.
-        </p>
-
+    <section class="intro-strip container reveal" aria-label="Portfolio highlights">
+      <div><strong>02</strong><span>Projects showcased</span></div>
+      <div><strong>05</strong><span>Technologies explored</span></div>
+      <div><strong>∞</strong><span>Always learning</span></div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact">
-
-        <h2>Contact Me</h2>
-
-        <p>Let's connect and build something amazing.</p>
-
-        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="main-btn">
-            GitHub
-        </a>
-
-        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="main-btn">
-            LinkedIn
-        </a>
-
+    <section class="content-section container" id="about">
+      <div class="section-heading reveal">
+        <p class="section-label">01 / ABOUT</p>
+        <h2>A little about <span class="gradient-text">me.</span></h2>
+        <p class="section-subtitle">A student, a builder, and a work in progress.</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-main panel reveal">
+          <p class="large-copy">I’m Ashish, a <span class="text-accent">BCA student</span> interested in how technology can solve everyday problems.</p>
+          <p>I’m currently developing my foundations in programming and web development. I learn best by creating practical projects, experimenting with ideas, and improving them step by step.</p>
+          <p>My current direction is Full Stack Development: building a strong base in front-end development while gradually learning the tools needed for the back end.</p>
+        </div>
+        <div class="about-side">
+          <div class="info-card reveal"><span class="info-icon">⌘</span><div><h3>Current focus</h3><p>Front-end fundamentals & practical projects</p></div></div>
+          <div class="info-card reveal"><span class="info-icon">⌖</span><div><h3>Education</h3><p>Bachelor of Computer Applications (BCA)</p></div></div>
+          <div class="info-card reveal"><span class="info-icon">↗</span><div><h3>Career direction</h3><p>Growing towards Full Stack Development</p></div></div>
+        </div>
+      </div>
     </section>
 
-    <!-- Footer -->
-    <footer>
+    <section class="content-section container" id="skills">
+      <div class="section-heading reveal">
+        <p class="section-label">02 / TOOLKIT</p>
+        <h2>Technologies I’m <span class="gradient-text">exploring.</span></h2>
+        <p class="section-subtitle">My current learning toolkit. I’m focused on building real understanding through practice.</p>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card reveal"><span class="skill-icon html-icon">5</span><h3>HTML</h3><p>Structuring web pages</p><span class="skill-tag">Web fundamentals</span></article>
+        <article class="skill-card reveal"><span class="skill-icon css-icon">✳</span><h3>CSS</h3><p>Layouts, styling & responsive design</p><span class="skill-tag">Web fundamentals</span></article>
+        <article class="skill-card reveal"><span class="skill-icon js-icon">JS</span><h3>JavaScript</h3><p>Interactivity & programming logic</p><span class="skill-tag">Learning</span></article>
+        <article class="skill-card reveal"><span class="skill-icon py-icon">Py</span><h3>Python</h3><p>Programming & application basics</p><span class="skill-tag">Learning</span></article>
+        <article class="skill-card reveal"><span class="skill-icon java-icon">J</span><h3>Java</h3><p>Object-oriented programming basics</p><span class="skill-tag">Learning</span></article>
+      </div>
+    </section>
 
-        <p>© 2026 Ashish Kumar. All Rights Reserved.</p>
+    <section class="content-section container" id="projects">
+      <div class="section-heading reveal">
+        <p class="section-label">03 / SELECTED WORK</p>
+        <h2>Things I’ve <span class="gradient-text">built.</span></h2>
+        <p class="section-subtitle">A couple of practical projects from my learning journey.</p>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card reveal">
+          <div class="project-art minios-art">
+            <div class="window-bar"><i></i><i></i><i></i><span>MiniOS / Desktop</span></div>
+            <div class="desktop-content"><div class="desktop-icon">▦<small>Files</small></div><div class="desktop-icon">⌘<small>Terminal</small></div><div class="terminal-window"><span>ashish@minios:~$</span><br>python virtual_os.py<br><b>System ready_</b></div></div>
+            <span class="art-label">PYTHON PROJECT</span>
+          </div>
+          <div class="project-body">
+            <div class="project-meta"><span>01 / VIRTUAL SYSTEM</span><span class="project-status">LIVE</span></div>
+            <h3>MiniOS</h3>
+            <p>A virtual operating system built using Python, exploring core operating-system concepts through a simple interactive experience.</p>
+            <div class="tech-list"><span>Python</span><span>Streamlit</span><span>JSON</span></div>
+            <a class="project-link" href="https://minios-ashish.streamlit.app/" target="_blank" rel="noopener noreferrer">View live project <span>↗</span></a>
+          </div>
+        </article>
 
-    </footer>
+        <article class="project-card reveal">
+          <div class="project-art chatbot-art">
+            <div class="chat-window">
+              <div class="chat-head"><span class="bot-avatar">✳</span><div><b>AI Assistant</b><small><i></i> Application preview</small></div><span class="chat-dots">•••</span></div>
+              <div class="chat-bubble user-bubble">Hey! What can you help me with?</div>
+              <div class="chat-bubble bot-bubble"><span class="bot-avatar tiny">✳</span><span>I’m an interactive chatbot application. Ask me a question to get started.</span></div>
+              <div class="chat-input">Message the assistant... <span>↑</span></div>
+            </div>
+            <span class="art-label">AI APPLICATION</span>
+          </div>
+          <div class="project-body">
+            <div class="project-meta"><span>02 / CHAT APPLICATION</span><span class="project-status">LIVE</span></div>
+            <h3>AI Chatbot</h3>
+            <p>An interactive chatbot application created to explore AI-powered conversations and connect a web interface with an API.</p>
+            <div class="tech-list"><span>Python</span><span>Streamlit</span><span>Groq API</span></div>
+            <a class="project-link" href="https://ashish-coder-hse7zeph3zpuzn7au4ngmo.streamlit.app/" target="_blank" rel="noopener noreferrer">View live project <span>↗</span></a>
+          </div>
+        </article>
+      </div>
+      <p class="project-note">Project descriptions reflect the current portfolio information. I’ll add source-code links and more technical details when the individual repositories are available.</p>
+    </section>
 
-    <script src="script.js"></script>
+    <section class="content-section container" id="journey">
+      <div class="section-heading reveal">
+        <p class="section-label">04 / MY JOURNEY</p>
+        <h2>Learning one step <span class="gradient-text">at a time.</span></h2>
+        <p class="section-subtitle">The direction I’m working towards.</p>
+      </div>
+      <div class="journey-card panel reveal">
+        <div class="journey-marker"><span></span></div>
+        <div class="journey-copy"><span class="journey-label">CURRENT CHAPTER</span><h3>BCA Student · Building my developer foundation</h3><p>Practising programming, strengthening web fundamentals and creating projects that help me apply what I learn.</p></div>
+        <div class="journey-next"><span>MY NEXT MILESTONE</span><strong>Full Stack Development</strong><small>Keep learning. Keep building.</small></div>
+      </div>
+    </section>
+
+    <section class="contact-section container reveal" id="contact">
+      <div class="contact-glow"></div>
+      <p class="section-label">05 / CONTACT</p>
+      <h2>Have an idea? Let’s<br><span class="gradient-text">connect.</span></h2>
+      <p>I’m open to learning opportunities, project discussions and connecting with fellow developers.</p>
+      <div class="contact-actions">
+        <a class="button button-primary" href="https://github.com/abhishekkr09patna-arch" target="_blank" rel="noopener noreferrer">Find me on GitHub <span>↗</span></a>
+        <a class="button button-secondary" href="mailto:">Email link coming soon</a>
+      </div>
+      <p class="contact-hint">For direct email contact, add your email address to the mail link in <code>index.html</code>.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner"><a class="brand" href="#home">Ashish<span>.</span></a><p>Designed & built by Ashish Kumar.</p><p>© <span id="current-year">2026</span> All rights reserved.</p></div>
+  </footer>
+  <a href="#home" class="back-to-top" aria-label="Back to top">↑</a>
 </body>
-
 </html>
